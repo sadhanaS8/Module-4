@@ -31,11 +31,16 @@ To write a Python program that sorts a dictionary's:
 
 ## 🧪Program
 
-<img width="807" height="146" alt="Screenshot 2026-12-10 110325" src="https://github.com/user-attachments/assets/04586e83-e513-4a08-84aa-1ee91af663e4" />
-
+```
+d = {'banana': 'yellow', 'apple': 'red', 'cherry': 'pink'}
+print("Original:", d)
+print("By keys:", dict(sorted(d.items())))
+print("By values:", dict(sorted(d.items(), key=lambda item: item[1])))
+```
 ## Sample Output
 
-<img width="862" height="123" alt="Screenshot 2026-12-10 110331" src="https://github.com/user-attachments/assets/5248e42d-03fc-4a7d-84a5-136f049a5297" />
+<img width="1231" height="508" alt="image" src="https://github.com/user-attachments/assets/06a7ab8b-7cc7-4155-a049-afe5d916f8a7" />
+
 
 ## Result
 Thus, the Python program to sort a dictionary by keys and by values was written and executed successfully, and the output was verified.
