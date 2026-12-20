@@ -12,11 +12,25 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
-<img width="423" height="277" alt="Screenshot 2026-12-10 110100" src="https://github.com/user-attachments/assets/37d8ff37-f91b-447b-bfca-4c05c7c07115" />
+```
+import math
+
+
+class cse:
+
+  def mech(self, r):
+    print(math.pi * r * r)
+
+
+r = float(input())
+obj = cse()
+obj.mech(r)
+```
 
 ## Output
+<img width="1270" height="617" alt="image" src="https://github.com/user-attachments/assets/d6b8fc01-a4b1-4ef1-b9f2-8c993ad90703" />
 
-<img width="331" height="115" alt="Screenshot 2026-12-10 110108" src="https://github.com/user-attachments/assets/0f9776b3-ba24-43d1-8499-a2f8936c73d4" />
+
 
 
 ## Result
