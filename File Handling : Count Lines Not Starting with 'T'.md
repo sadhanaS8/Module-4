@@ -32,7 +32,7 @@ with file_path.open("r", encoding="utf-8") as f:
 
 ```
 ## Output
-<img width="432" height="185" alt="Screenshot 2026-12-20 185612" src="https://github.com/user-attachments/assets/19f29052-f7ed-457f-b237-cabf202babc6" />
+<img width="1000" height="560" alt="image" src="https://github.com/user-attachments/assets/a8eed2d9-a18e-4a42-8292-a479060c6f77" />
 
 
 ## Result
